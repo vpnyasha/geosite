@@ -743,6 +743,7 @@ DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openh264.org
 DOMAIN-SUFFIX,openmedia.io
 DOMAIN-SUFFIX,openrouter.ai
@@ -931,6 +932,7 @@ DOMAIN-SUFFIX,scryde9.net
 DOMAIN-SUFFIX,sdxcentral.com
 DOMAIN-SUFFIX,se.com
 DOMAIN-SUFFIX,searchfloor.org
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,seasonvar.ru
 DOMAIN-SUFFIX,seconddinnertech.com
 DOMAIN-SUFFIX,selezen.org
@@ -1255,6 +1257,8 @@ DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
