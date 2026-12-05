@@ -743,6 +743,7 @@ domain:opal.google.com
 domain:openai.com
 domain:openai.com.cdn.cloudflare.net
 domain:openai.org
+domain:openaimerge.com
 domain:openh264.org
 domain:openmedia.io
 domain:openrouter.ai
@@ -931,6 +932,7 @@ domain:scryde9.net
 domain:sdxcentral.com
 domain:se.com
 domain:searchfloor.org
+domain:searchgpt.com
 domain:seasonvar.ru
 domain:seconddinnertech.com
 domain:selezen.org
@@ -1255,6 +1257,8 @@ full:http-intake.logs.us5.datadoghq.com
 full:notebooklm-pa.googleapis.com
 full:notebooklm.googleapis.com
 full:o1158394.ingest.us.sentry.io
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
 full:o33249.ingest.sentry.io
 full:o33249.ingest.us.sentry.io
 full:openai.qualtrics.com
